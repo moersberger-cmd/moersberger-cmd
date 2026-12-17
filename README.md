@@ -81,7 +81,7 @@ Alle Web-Apps laufen auf Servern in Deutschland. Offene Referenzdatensätze, Che
 | **MoersbergerIT Tools** | Über 350 kostenlose Browser-Werkzeuge (E-Rechnung, SEPA, PDF schwärzen, Steuern, Haustechnik, Fristen) | [moersbergerit.de/tools.html](https://www.moersbergerit.de/tools.html) |
 | **MoersbergerTools** | Eigenständige Browser-Werkzeuge und Vorlagen für Büro, Finanzen und Alltag | [moersbergertools.de](https://www.moersbergertools.de/) |
 | **MoersbergerSport** | Reifendruck-, Übersetzungs-, Kurbellängen- und Lauf-Rechner auf Basis offener Rechenmodelle | [moersbergersport.de](https://www.moersbergersport.de/) |
-| **MoersbergerGuide** | Redaktionelle Vergleiche und Auswahlhilfen | [moersbergerguide.de](https://www.moersbergerguide.de/) |
+| **MoersbergerGuide** | Unabhängige Parfum- & Duftzwilling-Vergleiche, [Preisindex (CC BY 4.0)](https://www.moersbergerguide.de/duftzwillinge/preisindex/) & [Flakon-Rechner](https://www.moersbergerguide.de/duftzwillinge/flakon-rechner/) | [moersbergerguide.de](https://www.moersbergerguide.de/) |
 
 ## Kontakt & Methodik
 
