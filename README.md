@@ -79,7 +79,7 @@ Alle Web-Apps laufen auf Servern in Deutschland. Offene Referenzdatensätze, Che
 | **DMARC-Checker** | Clientseitige Prüfung von SPF, DKIM und DMARC per DNS-over-HTTPS | [dmarc.moersbergerit.de](https://dmarc.moersbergerit.de/) |
 | **SealedInbox** | Kostenlose temporäre E-Mail-Adressen (nur Empfang) und Ende-zu-Ende-verschlüsselte Einmal-Notizen | [sealedinbox.eu](https://sealedinbox.eu/) |
 | **MoersbergerIT Tools** | Über 350 kostenlose Browser-Werkzeuge (E-Rechnung, SEPA, PDF schwärzen, Steuern, Haustechnik, Fristen) | [moersbergerit.de/tools.html](https://www.moersbergerit.de/tools.html) |
-| **MoersbergerTools** | Eigenständige Browser-Werkzeuge und Vorlagen für Büro, Finanzen und Alltag | [moersbergertools.de](https://www.moersbergertools.de/) |
+| **MoersbergerTools** | 93 kostenlose Browser-Werkzeuge für Büro, Finanzen & Alltag, [Offene Daten (CC BY 4.0)](https://www.moersbergertools.de/daten/) & [79 werbefreie Embeds](https://www.moersbergertools.de/einbinden/) | [moersbergertools.de](https://www.moersbergertools.de/) |
 | **MoersbergerSport** | Reifendruck-, Übersetzungs-, Kurbellängen- und Lauf-Rechner auf Basis offener Rechenmodelle | [moersbergersport.de](https://www.moersbergersport.de/) |
 | **MoersbergerGuide** | Unabhängige Parfum- & Duftzwilling-Vergleiche, [Preisindex (CC BY 4.0)](https://www.moersbergerguide.de/duftzwillinge/preisindex/) & [Flakon-Rechner](https://www.moersbergerguide.de/duftzwillinge/flakon-rechner/) | [moersbergerguide.de](https://www.moersbergerguide.de/) |
 
